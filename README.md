@@ -4,7 +4,7 @@ CoRe-WAM accelerates sequential world-action models that predict future video be
 
 ## TODO
 
-- [x]Release code on Lingbot-VA.
+- [✓]Release code on Lingbot-VA.
 - []Release checkpoints.
 - []Release code on FastWAM-IDM and Motus.
 
