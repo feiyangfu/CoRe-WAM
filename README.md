@@ -2,11 +2,6 @@
 
 CoRe-WAM accelerates sequential world-action models that predict future video before generating actions. It distills LingBot-VA to **one video step and one action step** per recurrent chunk. This repository includes training, inference, and evaluation code for RoboTwin 2.0 and LIBERO.
 
-## TODO
-
-- [✓]Release code on Lingbot-VA.
-- []Release checkpoints.
-- []Release code on FastWAM-IDM and Motus.
 
 ## Setup
 
